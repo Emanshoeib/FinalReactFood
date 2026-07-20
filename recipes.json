@@ -1,0 +1,1841 @@
+{
+  "recipes": [
+    {
+      "id": 1,
+      "name": "Classic Margherita Pizza",
+      "ingredients": [
+        {
+          "id": 1,
+          "name": "Pizza dough",
+          "price": 35
+        },
+        {
+          "id": 2,
+          "name": "Tomato sauce",
+          "price": 20
+        },
+        {
+          "id": 3,
+          "name": "Fresh mozzarella cheese",
+          "price": 65
+        },
+        {
+          "id": 4,
+          "name": "Fresh basil leaves",
+          "price": 15
+        },
+        {
+          "id": 5,
+          "name": "Olive oil",
+          "price": 18
+        },
+        {
+          "id": 6,
+          "name": "Salt and pepper to taste",
+          "price": 5
+        }
+      ],
+      "instructions": [
+        "Preheat the oven to 475°F (245°C).",
+        "Roll out the pizza dough and place it on a baking sheet.",
+        "Spread tomato sauce evenly over the dough.",
+        "Top with slices of fresh mozzarella cheese and fresh basil leaves.",
+        "Drizzle with olive oil and season with salt and pepper.",
+        "Bake in the preheated oven for 12-15 minutes or until the crust is golden and cheese is bubbly.",
+        "Slice and serve hot."
+      ],
+      "prepTimeMinutes": 20,
+      "cookTimeMinutes": 15,
+      "servings": 4,
+      "difficulty": "Easy",
+      "cuisine": "Italian",
+      "caloriesPerServing": 300,
+      "tags": [
+        "Pizza",
+        "Italian"
+      ],
+      "userId": 166,
+      "image": "https://cdn.dummyjson.com/recipe-images/1.webp",
+      "rating": 4.6,
+      "reviewCount": 98,
+      "mealType": [
+        "Dinner"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Vegetarian Stir-Fry",
+      "ingredients": [
+        {
+          "id": 7,
+          "name": "Tofu, cubed",
+          "price": 40
+        },
+        {
+          "id": 8,
+          "name": "Broccoli florets",
+          "price": 25
+        },
+        {
+          "id": 9,
+          "name": "Carrots, sliced",
+          "price": 15
+        },
+        {
+          "id": 10,
+          "name": "Bell peppers, sliced",
+          "price": 20
+        },
+        {
+          "id": 11,
+          "name": "Soy sauce",
+          "price": 15
+        },
+        {
+          "id": 12,
+          "name": "Ginger, minced",
+          "price": 10
+        },
+        {
+          "id": 13,
+          "name": "Garlic, minced",
+          "price": 10
+        },
+        {
+          "id": 14,
+          "name": "Sesame oil",
+          "price": 30
+        },
+        {
+          "id": 15,
+          "name": "Cooked rice for serving",
+          "price": 20
+        }
+      ],
+      "instructions": [
+        "In a wok or large skillet, heat sesame oil over medium-high heat.",
+        "Add cubed tofu and stir-fry until golden brown.",
+        "Add minced ginger and garlic, fry for 1 minute.",
+        "Add broccoli, carrots, and bell peppers. Cook until tender-crisp.",
+        "Pour soy sauce over the vegetables and tofu, tossing to coat.",
+        "Serve hot over cooked rice."
+      ],
+      "prepTimeMinutes": 15,
+      "cookTimeMinutes": 20,
+      "servings": 3,
+      "difficulty": "Easy",
+      "cuisine": "Asian",
+      "caloriesPerServing": 250,
+      "tags": [
+        "Vegetarian",
+        "Stir-fry",
+        "Asian"
+      ],
+      "userId": 143,
+      "image": "https://cdn.dummyjson.com/recipe-images/2.webp",
+      "rating": 4.7,
+      "reviewCount": 26,
+      "mealType": [
+        "Lunch"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Chocolate Chip Cookies",
+      "ingredients": [
+        {
+          "id": 16,
+          "name": "All-purpose flour",
+          "price": 18
+        },
+        {
+          "id": 17,
+          "name": "Butter, softened",
+          "price": 45
+        },
+        {
+          "id": 18,
+          "name": "Brown sugar",
+          "price": 22
+        },
+        {
+          "id": 19,
+          "name": "White sugar",
+          "price": 20
+        },
+        {
+          "id": 20,
+          "name": "Eggs",
+          "price": 20
+        },
+        {
+          "id": 21,
+          "name": "Vanilla extract",
+          "price": 25
+        },
+        {
+          "id": 22,
+          "name": "Baking soda",
+          "price": 8
+        },
+        {
+          "id": 23,
+          "name": "Salt",
+          "price": 5
+        },
+        {
+          "id": 24,
+          "name": "Semisweet chocolate chips",
+          "price": 50
+        }
+      ],
+      "instructions": [
+        "Preheat oven to 375°F (190°C).",
+        "Cream butter, brown sugar, and white sugar together until smooth.",
+        "Beat in eggs one at a time, then stir in vanilla.",
+        "Combine flour, baking soda, and salt; gradually blend into the creamed mixture.",
+        "Stir in chocolate chips.",
+        "Drop by rounded spoonfuls onto ungreased pans.",
+        "Bake for 8 to 10 minutes or until golden brown."
+      ],
+      "prepTimeMinutes": 15,
+      "cookTimeMinutes": 10,
+      "servings": 24,
+      "difficulty": "Easy",
+      "cuisine": "American",
+      "caloriesPerServing": 150,
+      "tags": [
+        "Cookies",
+        "Dessert",
+        "Baking"
+      ],
+      "userId": 34,
+      "image": "https://cdn.dummyjson.com/recipe-images/3.webp",
+      "rating": 4.9,
+      "reviewCount": 13,
+      "mealType": [
+        "Snack",
+        "Dessert"
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Chicken Alfredo Pasta",
+      "ingredients": [
+        {
+          "id": 25,
+          "name": "Fettuccine pasta",
+          "price": 28
+        },
+        {
+          "id": 26,
+          "name": "Chicken breast, sliced",
+          "price": 85
+        },
+        {
+          "id": 27,
+          "name": "Heavy cream",
+          "price": 42
+        },
+        {
+          "id": 28,
+          "name": "Parmesan cheese, grated",
+          "price": 60
+        },
+        {
+          "id": 29,
+          "name": "Garlic, minced",
+          "price": 10
+        },
+        {
+          "id": 30,
+          "name": "Butter",
+          "price": 30
+        },
+        {
+          "id": 31,
+          "name": "Salt and pepper to taste",
+          "price": 5
+        },
+        {
+          "id": 32,
+          "name": "Fresh parsley for garnish",
+          "price": 10
+        }
+      ],
+      "instructions": [
+        "Cook fettuccine pasta according to package instructions.",
+        "In a skillet, cook sliced chicken breast in butter until no longer pink.",
+        "Add minced garlic and cook for 1 minute.",
+        "Reduce heat, pour in heavy cream, and bring to a gentle simmer.",
+        "Stir in grated Parmesan cheese until melted and smooth.",
+        "Season with salt and pepper.",
+        "Combine cooked pasta with Alfredo sauce and chicken.",
+        "Garnish with fresh parsley before serving."
+      ],
+      "prepTimeMinutes": 15,
+      "cookTimeMinutes": 20,
+      "servings": 4,
+      "difficulty": "Medium",
+      "cuisine": "Italian",
+      "caloriesPerServing": 500,
+      "tags": [
+        "Pasta",
+        "Chicken"
+      ],
+      "userId": 136,
+      "image": "https://cdn.dummyjson.com/recipe-images/4.webp",
+      "rating": 4.8,
+      "reviewCount": 82,
+      "mealType": [
+        "Lunch",
+        "Dinner"
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Mango Salsa Chicken",
+      "ingredients": [
+        {
+          "id": 33,
+          "name": "Chicken breasts",
+          "price": 90
+        },
+        {
+          "id": 34,
+          "name": "Ripe mango, diced",
+          "price": 35
+        },
+        {
+          "id": 35,
+          "name": "Red onion, finely chopped",
+          "price": 10
+        },
+        {
+          "id": 36,
+          "name": "Cilantro, chopped",
+          "price": 12
+        },
+        {
+          "id": 37,
+          "name": "Lime juice",
+          "price": 8
+        },
+        {
+          "id": 38,
+          "name": "Jalapeño, minced",
+          "price": 10
+        },
+        {
+          "id": 39,
+          "name": "Salt and pepper to taste",
+          "price": 5
+        }
+      ],
+      "instructions": [
+        "Season chicken breasts with salt and pepper.",
+        "Grill or bake chicken until fully cooked.",
+        "In a bowl, combine diced mango, red onion, cilantro, lime juice, and minced jalapeño.",
+        "Top cooked chicken with fresh mango salsa and serve."
+      ],
+      "prepTimeMinutes": 15,
+      "cookTimeMinutes": 20,
+      "servings": 3,
+      "difficulty": "Easy",
+      "cuisine": "Mexican",
+      "caloriesPerServing": 380,
+      "tags": [
+        "Chicken",
+        "Salsa",
+        "Mexican"
+      ],
+      "userId": 26,
+      "image": "https://cdn.dummyjson.com/recipe-images/5.webp",
+      "rating": 4.9,
+      "reviewCount": 63,
+      "mealType": [
+        "Dinner"
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Berry Smoothie Bowl",
+      "ingredients": [
+        {
+          "id": 40,
+          "name": "Mixed berries (strawberries, blueberries, raspberries)",
+          "price": 45
+        },
+        {
+          "id": 41,
+          "name": "Banana",
+          "price": 12
+        },
+        {
+          "id": 42,
+          "name": "Greek yogurt",
+          "price": 30
+        },
+        {
+          "id": 43,
+          "name": "Almond milk",
+          "price": 22
+        },
+        {
+          "id": 44,
+          "name": "Chia seeds",
+          "price": 18
+        },
+        {
+          "id": 45,
+          "name": "Sliced almonds",
+          "price": 25
+        },
+        {
+          "id": 46,
+          "name": "Granola",
+          "price": 28
+        }
+      ],
+      "instructions": [
+        "Blend mixed berries, banana, Greek yogurt, and almond milk until smooth.",
+        "Pour the smoothie mixture into a bowl.",
+        "Top with chia seeds, sliced almonds, and granola.",
+        "Serve immediately."
+      ],
+      "prepTimeMinutes": 10,
+      "cookTimeMinutes": 0,
+      "servings": 1,
+      "difficulty": "Easy",
+      "cuisine": "Smoothie",
+      "caloriesPerServing": 210,
+      "tags": [
+        "Smoothie",
+        "Breakfast",
+        "Healthy"
+      ],
+      "userId": 102,
+      "image": "https://cdn.dummyjson.com/recipe-images/6.webp",
+      "rating": 4.7,
+      "reviewCount": 42,
+      "mealType": [
+        "Breakfast"
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Beef Tacos",
+      "ingredients": [
+        {
+          "id": 47,
+          "name": "Ground beef",
+          "price": 95
+        },
+        {
+          "id": 48,
+          "name": "Taco seasoning packet",
+          "price": 15
+        },
+        {
+          "id": 49,
+          "name": "Taco shells",
+          "price": 30
+        },
+        {
+          "id": 50,
+          "name": "Shredded lettuce",
+          "price": 12
+        },
+        {
+          "id": 51,
+          "name": "Diced tomatoes",
+          "price": 18
+        },
+        {
+          "id": 52,
+          "name": "Shredded cheddar cheese",
+          "price": 40
+        },
+        {
+          "id": 53,
+          "name": "Sour cream",
+          "price": 22
+        }
+      ],
+      "instructions": [
+        "Brown ground beef in a skillet over medium heat.",
+        "Drain excess fat and stir in taco seasoning according to packet instructions.",
+        "Warm taco shells in the oven.",
+        "Assemble tacos with seasoned beef, lettuce, tomatoes, cheese, and sour cream.",
+        "Serve warm."
+      ],
+      "prepTimeMinutes": 15,
+      "cookTimeMinutes": 15,
+      "servings": 4,
+      "difficulty": "Easy",
+      "cuisine": "Mexican",
+      "caloriesPerServing": 410,
+      "tags": [
+        "Tacos",
+        "Mexican",
+        "Beef"
+      ],
+      "userId": 88,
+      "image": "https://cdn.dummyjson.com/recipe-images/7.webp",
+      "rating": 4.5,
+      "reviewCount": 77,
+      "mealType": [
+        "Dinner"
+      ]
+    },
+    {
+      "id": 8,
+      "name": "Caprese Salad",
+      "ingredients": [
+        {
+          "id": 54,
+          "name": "Fresh mozzarella cheese, sliced",
+          "price": 60
+        },
+        {
+          "id": 55,
+          "name": "Ripe tomatoes, sliced",
+          "price": 25
+        },
+        {
+          "id": 56,
+          "name": "Fresh basil leaves",
+          "price": 15
+        },
+        {
+          "id": 57,
+          "name": "Extra virgin olive oil",
+          "price": 20
+        },
+        {
+          "id": 58,
+          "name": "Balsamic glaze",
+          "price": 28
+        },
+        {
+          "id": 59,
+          "name": "Salt and pepper",
+          "price": 5
+        }
+      ],
+      "instructions": [
+        "Arrange alternating slices of fresh mozzarella and tomatoes on a serving platter.",
+        "Tuck fresh basil leaves between the slices.",
+        "Drizzle extra virgin olive oil and balsamic glaze over the top.",
+        "Season with salt and pepper to taste.",
+        "Serve fresh."
+      ],
+      "prepTimeMinutes": 10,
+      "cookTimeMinutes": 0,
+      "servings": 2,
+      "difficulty": "Easy",
+      "cuisine": "Italian",
+      "caloriesPerServing": 190,
+      "tags": [
+        "Salad",
+        "Italian",
+        "Vegetarian"
+      ],
+      "userId": 51,
+      "image": "https://cdn.dummyjson.com/recipe-images/8.webp",
+      "rating": 4.6,
+      "reviewCount": 31,
+      "mealType": [
+        "Lunch"
+      ]
+    },
+    {
+      "id": 9,
+      "name": "Chicken Teriyaki",
+      "ingredients": [
+        {
+          "id": 60,
+          "name": "Chicken thighs, boneless",
+          "price": 80
+        },
+        {
+          "id": 61,
+          "name": "Soy sauce",
+          "price": 15
+        },
+        {
+          "id": 62,
+          "name": "Mirin",
+          "price": 25
+        },
+        {
+          "id": 63,
+          "name": "Sugar",
+          "price": 10
+        },
+        {
+          "id": 64,
+          "name": "Garlic, minced",
+          "price": 8
+        },
+        {
+          "id": 65,
+          "name": "Sesame seeds",
+          "price": 12
+        },
+        {
+          "id": 66,
+          "name": "Green onions, chopped",
+          "price": 10
+        }
+      ],
+      "instructions": [
+        "In a bowl, mix soy sauce, mirin, sugar, and garlic to create teriyaki sauce.",
+        "Cook chicken thighs in a pan over medium heat until browned.",
+        "Pour teriyaki sauce over chicken and simmer until sauce thickens.",
+        "Garnish with sesame seeds and green onions.",
+        "Serve hot with steamed rice."
+      ],
+      "prepTimeMinutes": 15,
+      "cookTimeMinutes": 20,
+      "servings": 3,
+      "difficulty": "Medium",
+      "cuisine": "Japanese",
+      "caloriesPerServing": 340,
+      "tags": [
+        "Chicken",
+        "Teriyaki",
+        "Japanese"
+      ],
+      "userId": 11,
+      "image": "https://cdn.dummyjson.com/recipe-images/9.webp",
+      "rating": 4.8,
+      "reviewCount": 54,
+      "mealType": [
+        "Dinner"
+      ]
+    },
+    {
+      "id": 10,
+      "name": "Greek Salad",
+      "ingredients": [
+        {
+          "id": 67,
+          "name": "Cucumbers, chopped",
+          "price": 15
+        },
+        {
+          "id": 68,
+          "name": "Tomatoes, chopped",
+          "price": 20
+        },
+        {
+          "id": 69,
+          "name": "Red onion, sliced",
+          "price": 8
+        },
+        {
+          "id": 70,
+          "name": "Kalamata olives",
+          "price": 30
+        },
+        {
+          "id": 71,
+          "name": "Feta cheese, crumbled",
+          "price": 45
+        },
+        {
+          "id": 72,
+          "name": "Olive oil",
+          "price": 18
+        },
+        {
+          "id": 73,
+          "name": "Dried oregano",
+          "price": 7
+        }
+      ],
+      "instructions": [
+        "In a large bowl, combine cucumbers, tomatoes, red onion, and Kalamata olives.",
+        "Top with crumbled feta cheese.",
+        "Drizzle with olive oil and sprinkle with dried oregano.",
+        "Toss gently and serve cold."
+      ],
+      "prepTimeMinutes": 15,
+      "cookTimeMinutes": 0,
+      "servings": 2,
+      "difficulty": "Easy",
+      "cuisine": "Greek",
+      "caloriesPerServing": 220,
+      "tags": [
+        "Salad",
+        "Greek",
+        "Vegetarian"
+      ],
+      "userId": 95,
+      "image": "https://cdn.dummyjson.com/recipe-images/10.webp",
+      "rating": 4.4,
+      "reviewCount": 29,
+      "mealType": [
+        "Lunch"
+      ]
+    },
+    {
+      "id": 11,
+      "name": "Chicken Curry",
+      "ingredients": [
+        {
+          "id": 74,
+          "name": "Chicken breast, cubed",
+          "price": 85
+        },
+        {
+          "id": 75,
+          "name": "Curry powder",
+          "price": 15
+        },
+        {
+          "id": 76,
+          "name": "Coconut milk",
+          "price": 35
+        },
+        {
+          "id": 77,
+          "name": "Onion, chopped",
+          "price": 10
+        },
+        {
+          "id": 78,
+          "name": "Garlic, minced",
+          "price": 8
+        },
+        {
+          "id": 79,
+          "name": "Ginger, grated",
+          "price": 10
+        },
+        {
+          "id": 80,
+          "name": "Vegetable oil",
+          "price": 12
+        }
+      ],
+      "instructions": [
+        "Sauté chopped onion, garlic, and ginger in vegetable oil until fragrant.",
+        "Add chicken cubes and cook until browned.",
+        "Stir in curry powder and pour coconut milk.",
+        "Simmer for 20 minutes until chicken is tender and sauce thickens.",
+        "Serve warm with rice or naan bread."
+      ],
+      "prepTimeMinutes": 20,
+      "cookTimeMinutes": 25,
+      "servings": 4,
+      "difficulty": "Medium",
+      "cuisine": "Indian",
+      "caloriesPerServing": 420,
+      "tags": [
+        "Curry",
+        "Chicken",
+        "Indian"
+      ],
+      "userId": 60,
+      "image": "https://cdn.dummyjson.com/recipe-images/11.webp",
+      "rating": 4.7,
+      "reviewCount": 110,
+      "mealType": [
+        "Dinner"
+      ]
+    },
+    {
+      "id": 12,
+      "name": "Avocado Toast",
+      "ingredients": [
+        {
+          "id": 81,
+          "name": "Sourdough bread slices",
+          "price": 25
+        },
+        {
+          "id": 82,
+          "name": "Ripe avocado",
+          "price": 35
+        },
+        {
+          "id": 83,
+          "name": "Lemon juice",
+          "price": 8
+        },
+        {
+          "id": 84,
+          "name": "Red pepper flakes",
+          "price": 6
+        },
+        {
+          "id": 85,
+          "name": "Salt and pepper",
+          "price": 5
+        }
+      ],
+      "instructions": [
+        "Toast bread slices until golden.",
+        "In a bowl, mash avocado with lemon juice, salt, and pepper.",
+        "Spread mashed avocado over toasted bread.",
+        "Sprinkle red pepper flakes on top and serve."
+      ],
+      "prepTimeMinutes": 10,
+      "cookTimeMinutes": 5,
+      "servings": 1,
+      "difficulty": "Easy",
+      "cuisine": "American",
+      "caloriesPerServing": 260,
+      "tags": [
+        "Breakfast",
+        "Avocado",
+        "Healthy"
+      ],
+      "userId": 12,
+      "image": "https://cdn.dummyjson.com/recipe-images/12.webp",
+      "rating": 4.6,
+      "reviewCount": 18,
+      "mealType": [
+        "Breakfast"
+      ]
+    },
+    {
+      "id": 13,
+      "name": "Beef Bolognese Pasta",
+      "ingredients": [
+        {
+          "id": 86,
+          "name": "Spaghetti pasta",
+          "price": 25
+        },
+        {
+          "id": 87,
+          "name": "Ground beef",
+          "price": 90
+        },
+        {
+          "id": 88,
+          "name": "Tomato puree",
+          "price": 22
+        },
+        {
+          "id": 89,
+          "name": "Onion, finely chopped",
+          "price": 10
+        },
+        {
+          "id": 90,
+          "name": "Garlic, minced",
+          "price": 8
+        },
+        {
+          "id": 91,
+          "name": "Olive oil",
+          "price": 18
+        },
+        {
+          "id": 92,
+          "name": "Parmesan cheese",
+          "price": 50
+        }
+      ],
+      "instructions": [
+        "Cook spaghetti according to package instructions.",
+        "Heat olive oil and sauté onion and garlic until soft.",
+        "Add ground beef and cook until browned.",
+        "Pour tomato puree and simmer for 20 minutes.",
+        "Serve sauce over cooked spaghetti and top with Parmesan cheese."
+      ],
+      "prepTimeMinutes": 15,
+      "cookTimeMinutes": 25,
+      "servings": 4,
+      "difficulty": "Medium",
+      "cuisine": "Italian",
+      "caloriesPerServing": 480,
+      "tags": [
+        "Pasta",
+        "Beef",
+        "Italian"
+      ],
+      "userId": 74,
+      "image": "https://cdn.dummyjson.com/recipe-images/13.webp",
+      "rating": 4.8,
+      "reviewCount": 89,
+      "mealType": [
+        "Dinner"
+      ]
+    },
+    {
+      "id": 14,
+      "name": "Pancakes",
+      "ingredients": [
+        {
+          "id": 93,
+          "name": "All-purpose flour",
+          "price": 18
+        },
+        {
+          "id": 94,
+          "name": "Milk",
+          "price": 15
+        },
+        {
+          "id": 95,
+          "name": "Egg",
+          "price": 10
+        },
+        {
+          "id": 96,
+          "name": "Sugar",
+          "price": 8
+        },
+        {
+          "id": 97,
+          "name": "Baking powder",
+          "price": 6
+        },
+        {
+          "id": 98,
+          "name": "Melted butter",
+          "price": 20
+        },
+        {
+          "id": 99,
+          "name": "Maple syrup for serving",
+          "price": 40
+        }
+      ],
+      "instructions": [
+        "In a bowl, mix flour, sugar, and baking powder.",
+        "Whisk in milk, egg, and melted butter until smooth.",
+        "Heat a griddle and pour batter to form pancakes.",
+        "Cook until bubbles form, then flip and cook until golden.",
+        "Serve warm with maple syrup."
+      ],
+      "prepTimeMinutes": 10,
+      "cookTimeMinutes": 10,
+      "servings": 3,
+      "difficulty": "Easy",
+      "cuisine": "American",
+      "caloriesPerServing": 310,
+      "tags": [
+        "Breakfast",
+        "Pancakes"
+      ],
+      "userId": 19,
+      "image": "https://cdn.dummyjson.com/recipe-images/14.webp",
+      "rating": 4.7,
+      "reviewCount": 65,
+      "mealType": [
+        "Breakfast"
+      ]
+    },
+    {
+      "id": 15,
+      "name": "Chicken Shawarma Wrap",
+      "ingredients": [
+        {
+          "id": 100,
+          "name": "Chicken breast, marinated",
+          "price": 85
+        },
+        {
+          "id": 101,
+          "name": "Pita bread",
+          "price": 20
+        },
+        {
+          "id": 102,
+          "name": "Garlic sauce",
+          "price": 25
+        },
+        {
+          "id": 103,
+          "name": "Pickles, sliced",
+          "price": 12
+        },
+        {
+          "id": 104,
+          "name": "French fries",
+          "price": 20
+        }
+      ],
+      "instructions": [
+        "Cook marinated chicken in a skillet until fully done.",
+        "Spread garlic sauce over pita bread.",
+        "Add cooked chicken, pickles, and fries.",
+        "Wrap tightly and grill for 2 minutes on each side.",
+        "Serve hot."
+      ],
+      "prepTimeMinutes": 20,
+      "cookTimeMinutes": 15,
+      "servings": 2,
+      "difficulty": "Medium",
+      "cuisine": "Middle Eastern",
+      "caloriesPerServing": 520,
+      "tags": [
+        "Wrap",
+        "Chicken",
+        "Middle Eastern"
+      ],
+      "userId": 150,
+      "image": "https://cdn.dummyjson.com/recipe-images/15.webp",
+      "rating": 4.9,
+      "reviewCount": 140,
+      "mealType": [
+        "Lunch",
+        "Dinner"
+      ]
+    },
+    {
+      "id": 16,
+      "name": "Grilled Salmon",
+      "ingredients": [
+        {
+          "id": 105,
+          "name": "Salmon fillet",
+          "price": 120
+        },
+        {
+          "id": 106,
+          "name": "Olive oil",
+          "price": 18
+        },
+        {
+          "id": 107,
+          "name": "Lemon juice",
+          "price": 8
+        },
+        {
+          "id": 108,
+          "name": "Garlic powder",
+          "price": 10
+        },
+        {
+          "id": 109,
+          "name": "Fresh dill",
+          "price": 12
+        }
+      ],
+      "instructions": [
+        "Season salmon with olive oil, lemon juice, garlic powder, and dill.",
+        "Preheat grill or skillet to medium-high.",
+        "Grill salmon for 4-5 minutes per side until cooked through.",
+        "Serve hot with lemon wedges."
+      ],
+      "prepTimeMinutes": 10,
+      "cookTimeMinutes": 10,
+      "servings": 2,
+      "difficulty": "Easy",
+      "cuisine": "Seafood",
+      "caloriesPerServing": 390,
+      "tags": [
+        "Salmon",
+        "Seafood",
+        "Healthy"
+      ],
+      "userId": 80,
+      "image": "https://cdn.dummyjson.com/recipe-images/16.webp",
+      "rating": 4.8,
+      "reviewCount": 58,
+      "mealType": [
+        "Dinner"
+      ]
+    },
+    {
+      "id": 17,
+      "name": "Mushroom Risotto",
+      "ingredients": [
+        {
+          "id": 110,
+          "name": "Arborio rice",
+          "price": 35
+        },
+        {
+          "id": 111,
+          "name": "Sliced mushrooms",
+          "price": 30
+        },
+        {
+          "id": 112,
+          "name": "Vegetable broth",
+          "price": 20
+        },
+        {
+          "id": 113,
+          "name": "Parmesan cheese",
+          "price": 50
+        },
+        {
+          "id": 114,
+          "name": "Butter",
+          "price": 25
+        },
+        {
+          "id": 115,
+          "name": "Onion, chopped",
+          "price": 10
+        }
+      ],
+      "instructions": [
+        "Sauté onion and mushrooms in butter until soft.",
+        "Add Arborio rice and stir for 2 minutes.",
+        "Gradually add warm vegetable broth, one ladle at a time, stirring until absorbed.",
+        "Stir in Parmesan cheese and butter before serving."
+      ],
+      "prepTimeMinutes": 15,
+      "cookTimeMinutes": 30,
+      "servings": 3,
+      "difficulty": "Hard",
+      "cuisine": "Italian",
+      "caloriesPerServing": 430,
+      "tags": [
+        "Risotto",
+        "Italian",
+        "Vegetarian"
+      ],
+      "userId": 43,
+      "image": "https://cdn.dummyjson.com/recipe-images/17.webp",
+      "rating": 4.6,
+      "reviewCount": 33,
+      "mealType": [
+        "Dinner"
+      ]
+    },
+    {
+      "id": 18,
+      "name": "Falafel Wrap",
+      "ingredients": [
+        {
+          "id": 116,
+          "name": "Falafel balls",
+          "price": 40
+        },
+        {
+          "id": 117,
+          "name": "Pita bread",
+          "price": 20
+        },
+        {
+          "id": 118,
+          "name": "Tahini sauce",
+          "price": 25
+        },
+        {
+          "id": 119,
+          "name": "Chopped tomatoes",
+          "price": 15
+        },
+        {
+          "id": 120,
+          "name": "Chopped cucumbers",
+          "price": 12
+        }
+      ],
+      "instructions": [
+        "Fry or bake falafel balls until crispy.",
+        "Warm pita bread and spread tahini sauce.",
+        "Place falafels, tomatoes, and cucumbers inside.",
+        "Wrap and serve warm."
+      ],
+      "prepTimeMinutes": 15,
+      "cookTimeMinutes": 10,
+      "servings": 2,
+      "difficulty": "Easy",
+      "cuisine": "Middle Eastern",
+      "caloriesPerServing": 350,
+      "tags": [
+        "Falafel",
+        "Vegan",
+        "Middle Eastern"
+      ],
+      "userId": 105,
+      "image": "https://cdn.dummyjson.com/recipe-images/18.webp",
+      "rating": 4.5,
+      "reviewCount": 48,
+      "mealType": [
+        "Lunch"
+      ]
+    },
+    {
+      "id": 19,
+      "name": "Caesar Salad",
+      "ingredients": [
+        {
+          "id": 121,
+          "name": "Romaine lettuce",
+          "price": 20
+        },
+        {
+          "id": 122,
+          "name": "Croutons",
+          "price": 15
+        },
+        {
+          "id": 123,
+          "name": "Parmesan cheese",
+          "price": 45
+        },
+        {
+          "id": 124,
+          "name": "Caesar dressing",
+          "price": 25
+        },
+        {
+          "id": 125,
+          "name": "Grilled chicken breast (optional)",
+          "price": 80
+        }
+      ],
+      "instructions": [
+        "Chop Romaine lettuce into bite-sized pieces.",
+        "In a large bowl, toss lettuce with Caesar dressing.",
+        "Top with croutons, shaved Parmesan, and grilled chicken if desired."
+      ],
+      "prepTimeMinutes": 10,
+      "cookTimeMinutes": 0,
+      "servings": 2,
+      "difficulty": "Easy",
+      "cuisine": "American",
+      "caloriesPerServing": 280,
+      "tags": [
+        "Salad",
+        "Caesar"
+      ],
+      "userId": 67,
+      "image": "https://cdn.dummyjson.com/recipe-images/19.webp",
+      "rating": 4.6,
+      "reviewCount": 51,
+      "mealType": [
+        "Lunch"
+      ]
+    },
+    {
+      "id": 20,
+      "name": "Beef Cheeseburger",
+      "ingredients": [
+        {
+          "id": 126,
+          "name": "Beef patty",
+          "price": 75
+        },
+        {
+          "id": 127,
+          "name": "Burger bun",
+          "price": 20
+        },
+        {
+          "id": 128,
+          "name": "Cheddar cheese slice",
+          "price": 18
+        },
+        {
+          "id": 129,
+          "name": "Lettuce and tomato slices",
+          "price": 15
+        },
+        {
+          "id": 130,
+          "name": "Burger sauce",
+          "price": 12
+        }
+      ],
+      "instructions": [
+        "Grill beef patty until cooked to desired level.",
+        "Melt cheddar cheese slice on top of the patty during the last minute.",
+        "Toast burger buns.",
+        "Assemble burger with sauce, lettuce, tomato, and cheese patty."
+      ],
+      "prepTimeMinutes": 10,
+      "cookTimeMinutes": 10,
+      "servings": 1,
+      "difficulty": "Easy",
+      "cuisine": "American",
+      "caloriesPerServing": 520,
+      "tags": [
+        "Burger",
+        "Beef",
+        "American"
+      ],
+      "userId": 22,
+      "image": "https://cdn.dummyjson.com/recipe-images/20.webp",
+      "rating": 4.8,
+      "reviewCount": 115,
+      "mealType": [
+        "Dinner"
+      ]
+    },
+    {
+      "id": 21,
+      "name": "French Toast",
+      "ingredients": [
+        {
+          "id": 131,
+          "name": "Bread slices",
+          "price": 15
+        },
+        {
+          "id": 132,
+          "name": "Eggs",
+          "price": 20
+        },
+        {
+          "id": 133,
+          "name": "Milk",
+          "price": 15
+        },
+        {
+          "id": 134,
+          "name": "Cinnamon",
+          "price": 10
+        },
+        {
+          "id": 135,
+          "name": "Butter",
+          "price": 20
+        },
+        {
+          "id": 136,
+          "name": "Maple syrup",
+          "price": 40
+        }
+      ],
+      "instructions": [
+        "Whisk eggs, milk, and cinnamon in a shallow bowl.",
+        "Dip bread slices in mixture until coated.",
+        "Melt butter in skillet and fry bread until golden on both sides.",
+        "Serve hot with maple syrup."
+      ],
+      "prepTimeMinutes": 10,
+      "cookTimeMinutes": 10,
+      "servings": 2,
+      "difficulty": "Easy",
+      "cuisine": "French",
+      "caloriesPerServing": 330,
+      "tags": [
+        "Breakfast",
+        "French Toast"
+      ],
+      "userId": 14,
+      "image": "https://cdn.dummyjson.com/recipe-images/21.webp",
+      "rating": 4.7,
+      "reviewCount": 39,
+      "mealType": [
+        "Breakfast"
+      ]
+    },
+    {
+      "id": 22,
+      "name": "Ramen Noodle Soup",
+      "ingredients": [
+        {
+          "id": 137,
+          "name": "Ramen noodles",
+          "price": 20
+        },
+        {
+          "id": 138,
+          "name": "Chicken or vegetable broth",
+          "price": 22
+        },
+        {
+          "id": 139,
+          "name": "Soft-boiled egg",
+          "price": 12
+        },
+        {
+          "id": 140,
+          "name": "Green onions",
+          "price": 8
+        },
+        {
+          "id": 141,
+          "name": "Soy sauce",
+          "price": 15
+        },
+        {
+          "id": 142,
+          "name": "Sesame oil",
+          "price": 25
+        }
+      ],
+      "instructions": [
+        "Bring broth to a boil and add soy sauce and sesame oil.",
+        "Add ramen noodles and cook for 3 minutes.",
+        "Pour into bowl and top with soft-boiled egg and green onions."
+      ],
+      "prepTimeMinutes": 10,
+      "cookTimeMinutes": 10,
+      "servings": 1,
+      "difficulty": "Easy",
+      "cuisine": "Japanese",
+      "caloriesPerServing": 380,
+      "tags": [
+        "Soup",
+        "Ramen",
+        "Japanese"
+      ],
+      "userId": 89,
+      "image": "https://cdn.dummyjson.com/recipe-images/22.webp",
+      "rating": 4.6,
+      "reviewCount": 73,
+      "mealType": [
+        "Lunch",
+        "Dinner"
+      ]
+    },
+    {
+      "id": 23,
+      "name": "Chicken Quesadilla",
+      "ingredients": [
+        {
+          "id": 143,
+          "name": "Tortillas",
+          "price": 25
+        },
+        {
+          "id": 144,
+          "name": "Cooked chicken, shredded",
+          "price": 80
+        },
+        {
+          "id": 145,
+          "name": "Mexican cheese blend",
+          "price": 45
+        },
+        {
+          "id": 146,
+          "name": "Salsa",
+          "price": 20
+        },
+        {
+          "id": 147,
+          "name": "Sour cream",
+          "price": 20
+        }
+      ],
+      "instructions": [
+        "Place tortilla in skillet and top half with shredded chicken and cheese.",
+        "Fold tortilla in half.",
+        "Cook until golden brown on both sides and cheese is melted.",
+        "Serve with salsa and sour cream."
+      ],
+      "prepTimeMinutes": 10,
+      "cookTimeMinutes": 10,
+      "servings": 2,
+      "difficulty": "Easy",
+      "cuisine": "Mexican",
+      "caloriesPerServing": 440,
+      "tags": [
+        "Quesadilla",
+        "Mexican",
+        "Chicken"
+      ],
+      "userId": 112,
+      "image": "https://cdn.dummyjson.com/recipe-images/23.webp",
+      "rating": 4.8,
+      "reviewCount": 61,
+      "mealType": [
+        "Lunch",
+        "Snack"
+      ]
+    },
+    {
+      "id": 24,
+      "name": "Apple Pie",
+      "ingredients": [
+        {
+          "id": 148,
+          "name": "Pie crusts",
+          "price": 35
+        },
+        {
+          "id": 149,
+          "name": "Apples, peeled and sliced",
+          "price": 30
+        },
+        {
+          "id": 150,
+          "name": "Sugar",
+          "price": 12
+        },
+        {
+          "id": 151,
+          "name": "Cinnamon",
+          "price": 10
+        },
+        {
+          "id": 152,
+          "name": "Butter",
+          "price": 20
+        }
+      ],
+      "instructions": [
+        "Mix sliced apples with sugar and cinnamon.",
+        "Fill pie crust with apple mixture and dot with butter.",
+        "Cover with top pie crust and bake at 375°F (190°C) for 45 minutes."
+      ],
+      "prepTimeMinutes": 25,
+      "cookTimeMinutes": 45,
+      "servings": 8,
+      "difficulty": "Medium",
+      "cuisine": "American",
+      "caloriesPerServing": 320,
+      "tags": [
+        "Pie",
+        "Dessert",
+        "Baking"
+      ],
+      "userId": 5,
+      "image": "https://cdn.dummyjson.com/recipe-images/24.webp",
+      "rating": 4.9,
+      "reviewCount": 85,
+      "mealType": [
+        "Dessert"
+      ]
+    },
+    {
+      "id": 25,
+      "name": "Guacamole and Chips",
+      "ingredients": [
+        {
+          "id": 153,
+          "name": "Ripe avocados",
+          "price": 60
+        },
+        {
+          "id": 154,
+          "name": "Lime juice",
+          "price": 8
+        },
+        {
+          "id": 155,
+          "name": "Onion, finely chopped",
+          "price": 10
+        },
+        {
+          "id": 156,
+          "name": "Cilantro, chopped",
+          "price": 12
+        },
+        {
+          "id": 157,
+          "name": "Tortilla chips",
+          "price": 30
+        }
+      ],
+      "instructions": [
+        "Mash avocados in a bowl.",
+        "Stir in lime juice, chopped onion, and cilantro.",
+        "Season with salt to taste.",
+        "Serve fresh with tortilla chips."
+      ],
+      "prepTimeMinutes": 10,
+      "cookTimeMinutes": 0,
+      "servings": 4,
+      "difficulty": "Easy",
+      "cuisine": "Mexican",
+      "caloriesPerServing": 270,
+      "tags": [
+        "Snack",
+        "Mexican",
+        "Guacamole"
+      ],
+      "userId": 78,
+      "image": "https://cdn.dummyjson.com/recipe-images/25.webp",
+      "rating": 4.7,
+      "reviewCount": 38,
+      "mealType": [
+        "Snack"
+      ]
+    },
+    {
+      "id": 26,
+      "name": "Chicken Tikka Masala",
+      "ingredients": [
+        {
+          "id": 158,
+          "name": "Chicken breast, diced",
+          "price": 90
+        },
+        {
+          "id": 159,
+          "name": "Yogurt",
+          "price": 20
+        },
+        {
+          "id": 160,
+          "name": "Tikka masala paste",
+          "price": 30
+        },
+        {
+          "id": 161,
+          "name": "Tomato sauce",
+          "price": 20
+        },
+        {
+          "id": 162,
+          "name": "Heavy cream",
+          "price": 40
+        }
+      ],
+      "instructions": [
+        "Marinate chicken in yogurt and tikka paste.",
+        "Cook chicken in skillet until browned.",
+        "Add tomato sauce and cream, simmer for 15 minutes.",
+        "Serve warm with basmati rice."
+      ],
+      "prepTimeMinutes": 20,
+      "cookTimeMinutes": 20,
+      "servings": 4,
+      "difficulty": "Medium",
+      "cuisine": "Indian",
+      "caloriesPerServing": 510,
+      "tags": [
+        "Curry",
+        "Chicken",
+        "Indian"
+      ],
+      "userId": 130,
+      "image": "https://cdn.dummyjson.com/recipe-images/26.webp",
+      "rating": 4.9,
+      "reviewCount": 150,
+      "mealType": [
+        "Dinner"
+      ]
+    },
+    {
+      "id": 27,
+      "name": "Pad Thai",
+      "ingredients": [
+        {
+          "id": 163,
+          "name": "Rice noodles",
+          "price": 25
+        },
+        {
+          "id": 164,
+          "name": "Shrimp or chicken",
+          "price": 95
+        },
+        {
+          "id": 165,
+          "name": "Pad Thai sauce",
+          "price": 30
+        },
+        {
+          "id": 166,
+          "name": "Bean sprouts",
+          "price": 15
+        },
+        {
+          "id": 167,
+          "name": "Crushed peanuts",
+          "price": 20
+        },
+        {
+          "id": 168,
+          "name": "Lime wedges",
+          "price": 8
+        }
+      ],
+      "instructions": [
+        "Soak rice noodles in warm water.",
+        "Stir-fry shrimp/chicken in pan.",
+        "Add noodles and Pad Thai sauce, stir until coated.",
+        "Garnish with bean sprouts, crushed peanuts, and lime."
+      ],
+      "prepTimeMinutes": 15,
+      "cookTimeMinutes": 15,
+      "servings": 2,
+      "difficulty": "Medium",
+      "cuisine": "Thai",
+      "caloriesPerServing": 460,
+      "tags": [
+        "Noodles",
+        "Thai"
+      ],
+      "userId": 92,
+      "image": "https://cdn.dummyjson.com/recipe-images/27.webp",
+      "rating": 4.8,
+      "reviewCount": 94,
+      "mealType": [
+        "Lunch",
+        "Dinner"
+      ]
+    },
+    {
+      "id": 28,
+      "name": "French Onion Soup",
+      "ingredients": [
+        {
+          "id": 169,
+          "name": "Onions, thinly sliced",
+          "price": 20
+        },
+        {
+          "id": 170,
+          "name": "Beef broth",
+          "price": 25
+        },
+        {
+          "id": 171,
+          "name": "Baguette slices",
+          "price": 20
+        },
+        {
+          "id": 172,
+          "name": "Gruyere cheese",
+          "price": 60
+        },
+        {
+          "id": 173,
+          "name": "Butter",
+          "price": 20
+        }
+      ],
+      "instructions": [
+        "Caramelize sliced onions in butter over low heat for 30 minutes.",
+        "Add beef broth and simmer for 20 minutes.",
+        "Ladle soup into oven-safe bowls, top with baguette slice and Gruyere.",
+        "Broil until cheese is melted and bubbly."
+      ],
+      "prepTimeMinutes": 15,
+      "cookTimeMinutes": 50,
+      "servings": 4,
+      "difficulty": "Medium",
+      "cuisine": "French",
+      "caloriesPerServing": 310,
+      "tags": [
+        "Soup",
+        "French"
+      ],
+      "userId": 31,
+      "image": "https://cdn.dummyjson.com/recipe-images/28.webp",
+      "rating": 4.5,
+      "reviewCount": 27,
+      "mealType": [
+        "Dinner"
+      ]
+    },
+    {
+      "id": 29,
+      "name": "Hummus and Pita",
+      "ingredients": [
+        {
+          "id": 174,
+          "name": "Canned chickpeas",
+          "price": 20
+        },
+        {
+          "id": 175,
+          "name": "Tahini",
+          "price": 30
+        },
+        {
+          "id": 176,
+          "name": "Olive oil",
+          "price": 18
+        },
+        {
+          "id": 177,
+          "name": "Lemon juice",
+          "price": 8
+        },
+        {
+          "id": 178,
+          "name": "Garlic",
+          "price": 6
+        },
+        {
+          "id": 179,
+          "name": "Pita bread",
+          "price": 20
+        }
+      ],
+      "instructions": [
+        "Blend chickpeas, tahini, lemon juice, garlic, and olive oil until smooth.",
+        "Transfer to a bowl and drizzle with extra olive oil.",
+        "Serve warm with sliced pita bread."
+      ],
+      "prepTimeMinutes": 10,
+      "cookTimeMinutes": 0,
+      "servings": 4,
+      "difficulty": "Easy",
+      "cuisine": "Middle Eastern",
+      "caloriesPerServing": 240,
+      "tags": [
+        "Hummus",
+        "Middle Eastern",
+        "Vegan"
+      ],
+      "userId": 108,
+      "image": "https://cdn.dummyjson.com/recipe-images/29.webp",
+      "rating": 4.7,
+      "reviewCount": 40,
+      "mealType": [
+        "Snack"
+      ]
+    },
+    {
+      "id": 30,
+      "name": "Tiramisu",
+      "ingredients": [
+        {
+          "id": 180,
+          "name": "Ladyfingers cookies",
+          "price": 40
+        },
+        {
+          "id": 181,
+          "name": "Mascarpone cheese",
+          "price": 70
+        },
+        {
+          "id": 182,
+          "name": "Espresso coffee",
+          "price": 25
+        },
+        {
+          "id": 183,
+          "name": "Heavy cream",
+          "price": 35
+        },
+        {
+          "id": 184,
+          "name": "Cocoa powder",
+          "price": 15
+        }
+      ],
+      "instructions": [
+        "Dip ladyfingers quickly in espresso and layer in dish.",
+        "Whip mascarpone cheese with heavy cream until thick.",
+        "Spread cream mixture over ladyfingers.",
+        "Dust top generously with cocoa powder and chill before serving."
+      ],
+      "prepTimeMinutes": 30,
+      "cookTimeMinutes": 0,
+      "servings": 6,
+      "difficulty": "Medium",
+      "cuisine": "Italian",
+      "caloriesPerServing": 420,
+      "tags": [
+        "Tiramisu",
+        "Dessert",
+        "Italian"
+      ],
+      "userId": 4,
+      "image": "https://cdn.dummyjson.com/recipe-images/30.webp",
+      "rating": 4.9,
+      "reviewCount": 160,
+      "mealType": [
+        "Dessert"
+      ]
+    }
+  ],
+  "total": 30,
+  "skip": 0,
+  "limit": 30
+}
